@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>invalid pseudo class selector</title>
+        <style>
+          input:valid{
+                background-color: rgb(116, 32, 140);
+                color:white;
+            }
+            input:invalid{
+                background-color:red;
+                color:white;
+            }
+        </style>
+    </head>
+    <body>
+        name:<input type="text" maxlength="5">
+        email:<input type="email">
+        <input type="submit">
+    </body>
+</html>
